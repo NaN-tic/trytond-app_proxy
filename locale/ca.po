@@ -61,3 +61,11 @@ msgstr "Administrador App Proxy"
 msgctxt "view:app.proxy:"
 msgid "Configuration"
 msgstr "Configuració"
+
+msgctxt "model:app.proxy,string:"
+msgid "App Proxy"
+msgstr "App Proxy per aplicacions web i Tryton"
+
+msgctxt "model:ir.message,text:incorrect_json"
+msgid "The received JSON is incorrect."
+msgstr "El JSON rebut és incorrecte."
